@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Quicksand:wght@300..700&family=Roboto+Slab:wght@100..900&display=swap');
+
+
+p,
+h1 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.radio{
+   border: solid 2px aqua;
+}
+
+
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid black 2px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+#Borda {
+    border-left: solid black 2px;
+    border-right: solid black 2px;
+}
+
+.final{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
